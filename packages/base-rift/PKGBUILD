@@ -1,0 +1,27 @@
+# Maintainer: Sandwhiched <sandwh1ched.real@gmail.com>
+
+pkgname=base-rift
+pkgver=1
+pkgrel=1
+pkgdesc="Core packages required for a Rift installation"
+changelog="Changelog.md"
+arch=("x86_64")
+url="https://rift.thambone.org"
+license=("BSD-3-Clause")
+depends=(
+    # critical to functionality
+    "filesystem-rift" "gcc-libs" "glibc" "zsh"
+
+    # userland/POSIX utilities
+    "coreutils" "file" "findutils" "gawk" "procps-ng" "sed" "tar"
+
+    # standard Linux toolchain
+    "bzip2" "gettext" "gzip" "pciutils" "psmisc" "shadow" "util-linux" "xz"
+
+    # Rift requirements
+    "archlinux-keyring" "dima" "licenses" "pacman"
+
+    # Networking
+    "iputils" "iproute2"
+)
+optdepends=("linux: required for directly running on hardware")
